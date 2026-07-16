@@ -1,0 +1,16 @@
+br/dev/pedro/webfluxstudy/exception/PedidoNaoEncontradoException.class
+br/dev/pedro/webfluxstudy/repository/ItemPedidoRepository.class
+br/dev/pedro/webfluxstudy/exception/GlobalErrorWebExceptionHandler.class
+br/dev/pedro/webfluxstudy/domain/StatusPedido.class
+br/dev/pedro/webfluxstudy/dto/PedidoDtos$ItemResponse.class
+br/dev/pedro/webfluxstudy/domain/ItemPedido.class
+br/dev/pedro/webfluxstudy/web/PedidoHandler.class
+br/dev/pedro/webfluxstudy/dto/PedidoDtos$CriarPedidoRequest.class
+br/dev/pedro/webfluxstudy/repository/PedidoRepository.class
+br/dev/pedro/webfluxstudy/dto/PedidoDtos$ItemRequest.class
+br/dev/pedro/webfluxstudy/domain/Pedido.class
+br/dev/pedro/webfluxstudy/WebfluxStudyApplication.class
+br/dev/pedro/webfluxstudy/dto/PedidoDtos.class
+br/dev/pedro/webfluxstudy/web/PedidoRouter.class
+br/dev/pedro/webfluxstudy/service/PedidoService.class
+br/dev/pedro/webfluxstudy/dto/PedidoDtos$PedidoResponse.class

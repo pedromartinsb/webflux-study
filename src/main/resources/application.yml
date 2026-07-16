@@ -1,0 +1,26 @@
+spring:
+  application:
+    name: webflux-study
+
+  r2dbc:
+    url: r2dbc:postgresql://localhost:5432/webflux_study
+    username: webflux_study
+    password: webflux_study
+    pool:
+      enabled: true
+      initial-size: 5
+      max-size: 20
+
+  # Flyway não fala R2DBC. Ele usa este datasource JDBC "clássico" só na
+  # inicialização, para rodar as migrations. A aplicação em runtime nunca
+  # usa esse datasource — só o pool R2DBC acima é usado pelos repositories.
+  flyway:
+    url: jdbc:postgresql://localhost:5432/webflux_study
+    user: webflux_study
+    password: webflux_study
+    locations: classpath:db/migration
+
+logging:
+  level:
+    org.springframework.r2dbc: DEBUG
+    reactor.netty.http.client: INFO
